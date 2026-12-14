@@ -1,0 +1,5 @@
+*.o
+/rxgrep
+/rxsub
+/rxgrep-leak
+*.docx
